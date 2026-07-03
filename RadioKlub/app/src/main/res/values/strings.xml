@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Radio Klub Travnik</string>
+
+    <!-- Home -->
+    <string name="title_home">Početna</string>
+    <string name="home_tagline">Dobrodošli u klupsku aplikaciju</string>
+    <string name="home_go_members">Pregledaj članove kluba</string>
+    <string name="home_go_gallery">Pogledaj fotografije</string>
+    <string name="home_go_events">Provjeri raspored sastanaka</string>
+    <string name="home_go_links">Korisni linkovi i udruženja</string>
+
+    <!-- Bottom nav -->
+    <string name="title_members">Članovi</string>
+    <string name="title_gallery">Galerija</string>
+    <string name="title_events">Raspored</string>
+    <string name="title_links">Linkovi</string>
+
+    <!-- Links -->
+    <string name="links_subtitle">Korisne stranice radioamatera u regiji</string>
+</resources>

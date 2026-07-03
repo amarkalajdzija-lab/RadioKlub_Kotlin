@@ -1,0 +1,41 @@
+package ba.deltatravnik.airsoft.ui.members
+
+import android.os.Bundle
+import android.view.LayoutInflater
+import android.view.View
+import android.view.ViewGroup
+import androidx.fragment.app.Fragment
+import androidx.recyclerview.widget.LinearLayoutManager
+import ba.deltatravnik.airsoft.databinding.FragmentMembersBinding
+
+class MembersFragment : Fragment() {
+
+    private var _binding: FragmentMembersBinding? = null
+    private val binding get() = _binding!!
+
+    override fun onCreateView(
+        inflater: LayoutInflater, container: ViewGroup?, savedInstanceState: Bundle?
+    ): View {
+        _binding = FragmentMembersBinding.inflate(inflater, container, false)
+        return binding.root
+    }
+
+    override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
+        super.onViewCreated(view, savedInstanceState)
+
+        // OVDJE uredi listu članova kluba - dodaj/izmijeni/obriši po želji.
+        val members = listOf(
+            Member(name = "Amar Delić", role = "Predsjednik kluba", rank = "E7ABC"),
+            Member(name = "Ime Prezime", role = "Operater", rank = "E7XYZ"),
+            Member(name = "Ime Prezime", role = "Operater", rank = "Novak")
+        )
+
+        binding.rvMembers.layoutManager = LinearLayoutManager(requireContext())
+        binding.rvMembers.adapter = MembersAdapter(members)
+    }
+
+    override fun onDestroyView() {
+        super.onDestroyView()
+        _binding = null
+    }
+}

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Airsoft / militarna paleta -->
+    <color name="delta_green_dark">#1B2A1E</color>
+    <color name="delta_green">#3D5A3D</color>
+    <color name="delta_green_light">#6B8E5A</color>
+    <color name="delta_olive">#4A5D23</color>
+    <color name="delta_black">#121212</color>
+    <color name="delta_sand">#C2B280</color>
+    <color name="delta_orange">#E85D04</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="surface">#1E241C</color>
+    <color name="surface_light">#2A332A</color>
+    <color name="text_primary">#F2F2F0</color>
+    <color name="text_secondary">#B5C2AE</color>
+</resources>

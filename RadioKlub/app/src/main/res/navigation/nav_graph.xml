@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="ba.deltatravnik.airsoft.ui.home.HomeFragment"
+        android:label="@string/title_home" />
+
+    <fragment
+        android:id="@+id/membersFragment"
+        android:name="ba.deltatravnik.airsoft.ui.members.MembersFragment"
+        android:label="@string/title_members" />
+
+    <fragment
+        android:id="@+id/galleryFragment"
+        android:name="ba.deltatravnik.airsoft.ui.gallery.GalleryFragment"
+        android:label="@string/title_gallery" />
+
+    <fragment
+        android:id="@+id/eventsFragment"
+        android:name="ba.deltatravnik.airsoft.ui.events.EventsFragment"
+        android:label="@string/title_events" />
+
+    <fragment
+        android:id="@+id/linksFragment"
+        android:name="ba.deltatravnik.airsoft.ui.links.LinksFragment"
+        android:label="@string/title_links" />
+
+</navigation>
